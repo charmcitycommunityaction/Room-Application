@@ -1,2 +1,6 @@
-# Room-Application
-Douglas Holt Management rooms for rent.
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  reactStrictMode: true,
+};
+
+module.exports = nextConfig;
